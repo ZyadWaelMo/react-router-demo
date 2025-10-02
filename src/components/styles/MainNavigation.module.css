@@ -1,0 +1,15 @@
+.plainLinks {
+    text-decoration: none;
+    color: rgb(108, 196, 255);
+    margin-right: 1rem;
+}
+.plainLinks:hover {
+    text-decoration: none;
+    color: rgb(0, 120, 201);
+    margin-right: 1rem;
+}
+.active {
+    text-decoration: underline;
+    color: rgb(0, 120, 201);
+    margin-right: 1rem;
+}
